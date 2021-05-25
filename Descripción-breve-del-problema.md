@@ -8,11 +8,6 @@
 **inserar descripcion **
 
 
-También existen los poderes que se encarga de darle mejoras al jugador estos son:
-* push: permite empujar al otro jugador más con fuerza
-* shield: es un escudo que repele los empujes
-* jumper: permite tener 4 saltos extra.
-
 
 ***
 
@@ -27,6 +22,8 @@ El lenguaje que se utiliza para desarrollar el proyecto es C++ y C#, además se 
 
 
 La comunicación todos los eventos del juego, se realiza por una comunicación de Sockets de C++ y C#. Los eventos los envía de son enviados desde un Servidor echo en C++. El cliente, desarrollado en C#, interpreta los datos y realiza todo el despliegue gráfico del juego mediante Unity.
+
+***
 
 # Implementacion de objetivos del curso 
 
