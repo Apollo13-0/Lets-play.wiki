@@ -1,15 +1,11 @@
 # ¿De qué trata?
 
-Build a Tree es juego de retos, basado en Super Smash Bros, pero a diferencia de Smash este juego no es juego de peleas si no juego de retos  o "challenge", gana el jugador quede en pie o tenga más puntos gana el juego. 
+**inserar descripcion ** 
 
 
 # ¿Cómo funciona el gameplay?
 
-Los jugadores iniciarán con 0 puntos, cada cierto tiempo se activara un evento de "challenge", en ese momento los jugadores se les asigna un árbol el cual tienen que construir con sus nodos respectivos, cada árbol consta de 5 nodos. 
-
-Los nodos de los árboles caen durante el "challenge" en un tiempo aleatorio. Si un jugador toma los nodos de otro árbol, este pierde el progreso que tiene hasta ahora. El  "challenge" termina cuando un jugador complete su árbol.
-
-Con el fin derrotar a otros jugadores estos pueden, empujarlo para que caigan de la plataforma y sean el único en la plataforma y ganen el juego debido a que es el último en quedar de pie.
+**inserar descripcion **
 
 
 También existen los poderes que se encarga de darle mejoras al jugador estos son:
