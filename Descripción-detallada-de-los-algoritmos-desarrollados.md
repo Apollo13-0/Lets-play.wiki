@@ -40,13 +40,22 @@ Un algoritmo genético trata de replicar el modelo de selección natural que pro
 
 ## Funcionamiento de la clase 
 Se interpreta como una matriz de números el rompecabezas a armar con la clase GAPad, el algoritmo tiene la capacidad de desordenar el rompecabezas por su cuenta con un propio método llamado 'suffle()'. 
-*Foto de Pad y shuffle*
-Con el rompecabezas ya creado y barajado se emplea un Genetic Solver encargado de inicializar la población original,
-*Foto de Solver*
+
+**Foto de Pad y shuffle**
+
+Con el rompecabezas ya creado y barajado se emplea un Genetic Solver encargado de inicializar la población original
+
+**Foto de Solver**
+
 Luego se hace un cruce de los individuos para mezclar los genes que posee cada uno y así dar paso a una nueva generación.
-*Foto cross over*
+
+**Foto cross over**
+
 Esta nueva generación se emplea en el calculo del error tanto el asociado a la matriz como al asociado al largo del gen del cromosoma
-*Foto calculate error*
+
+**Foto calculate error**
+
 Seguidamente, se determina el mejor individuo en base a el error calculado con anterioridad. El propio algoritmo encuentra una solución al rompecabezas cuando el error asociado a la matriz es 0, a pesar de que no siempre encuentra la respuesta correcta, determina una respuesta óptima al finalizar las iteraciones máximas con el individuo que posea menor error.
-*Foto calculate error*
+
+**Foto calculate error**
    
