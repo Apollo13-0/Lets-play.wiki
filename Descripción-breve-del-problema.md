@@ -1,12 +1,11 @@
 # BP game
 
-**inserar descripcion ** 
+Uno de los principales objetivos del proyecto es realizar un juego basado en un futbolín de modalidad máquina versus jugador, con el objetivo de que el individuo que llegue a la cantidad de goles establecida es el ganador. Para la máquina se implementará un algoritmo de Backtracking para determinar la mejor ruta para anotar un gol, en el caso del jugador se aplicará un algoritmo de Pathfinding A* para sugerirle la ruta más corta para la anotación. 
 
 
 # Genetic Puzzle
 
-**inserar descripcion **
-
+Otra parte esencial del proyecto es la creación de un programa que reciba una imagen para su fragmentación en n partes con el fin de desordenar las partes que conforman la imagen y hacer un rompecabezas, el cual será ordenado por un algoritmo genético de la manera más óptima que pueda encontrar.
 
 
 ***
