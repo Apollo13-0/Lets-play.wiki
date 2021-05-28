@@ -25,12 +25,28 @@ Los mensajes son mandados en forma de string con formato Json. No solamente reci
 
 **instertar imagen del servidor**
 
-# Pathfindin A*
+# Pathfinding A*
 
-Es un algoritmo desarrollado para la detección mas corta desde el balón hasta la portería de la computadora. Para detectar este camino recibe una matriz cargada con los obstáculos y va decidiendo el camino dependiendo de peso que conlleva hacer cada acción. 
+Es un algoritmo desarrollado para la detección más corta desde el balón hasta la portería de la computadora. Para detectar este camino recibe una matriz cargada con los obstáculos y va decidiendo el camino dependiendo de peso que conlleva hacer cada acción. 
 
 ## Funcionamiento de la clase
 Para hacer un movimiento en diagonal en la matriz cuesta 1.4 y un movimiento en horizontal o vertical solamente 1, se decidieron estos valores en base a que la bola necesita más potencia para viajar en diagonal que en horizontal o vertical. El algoritmo va eligiendo padres dependiendo de su heurística para revisar los nodos adyacentes y calcular sus heurísticas para elegir al próximo padre. Estos padres se van guardando en una lista (Closed List) al igual que los nodos a los que ya se les calculo la heurística se guardan en otro (Open List). El algoritmo finalmente retorna el camino que encontró en forma de una lista con las posiciones de los nodos en la matriz.
 
 **Insertar imagen del Pathfinding**
+
+# Algoritmo Genético 
+
+Un algoritmo genético trata de replicar el modelo de selección natural que propuso Darwin. Este modelo básicamente dice que, dentro de una población, los individuos que sobreviven son aquellos que están más adaptados al medio. El algoritmo genético se utiliza para resolver problemas de búsqueda y optimización pues se basan en hacer evolucionar poblaciones de soluciones hacia valores óptimos del problema. 
+
+## Funcionamiento de la clase 
+Se interpreta como una matriz de números el rompecabezas a armar con la clase GAPad, el algoritmo tiene la capacidad de desordenar el rompecabezas por su cuenta con un propio método llamado 'suffle()'. 
+*Foto de Pad y shuffle*
+Con el rompecabezas ya creado y barajado se emplea un Genetic Solver encargado de inicializar la población original,
+*Foto de Solver*
+Luego se hace un cruce de los individuos para mezclar los genes que posee cada uno y así dar paso a una nueva generación.
+*Foto cross over*
+Esta nueva generación se emplea en el calculo del error tanto el asociado a la matriz como al asociado al largo del gen del cromosoma
+*Foto calculate error*
+Seguidamente, se determina el mejor individuo en base a el error calculado con anterioridad. El propio algoritmo encuentra una solución al rompecabezas cuando el error asociado a la matriz es 0, a pesar de que no siempre encuentra la respuesta correcta, determina una respuesta óptima al finalizar las iteraciones máximas con el individuo que posea menor error.
+*Foto calculate error*
    
