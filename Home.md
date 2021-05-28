@@ -7,7 +7,7 @@ Para correr el archivo del juego se requiere tener Unity Este puede ser ejecutad
 
 Este es un proyecto realizado por:
 
-* Ingrid
+* Ingrid Vargas Badilla
 * Jose Ignacio Calderón Díaz
-* Bryan
+* Bryan Martínez Rojas
 
