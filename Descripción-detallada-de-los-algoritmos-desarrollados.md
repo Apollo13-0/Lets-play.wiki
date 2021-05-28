@@ -16,7 +16,7 @@ Este método crea una lista de nodos visitados y una lista de solución las cual
 
 El método verifica si el punto de inicio esta en la lista de nodos visitados, en el caso que no este se aplica la recursividad a partir de ese punto. en caso que retorne verdadero este lo agrega a la lista de resultado y así sucesivamente hasta que el punto de inicio y el punto final sean el mismo. 
 
-#Servidor
+# Servidor
 
 Esta función inicia un socket server que se encarga de escuchar en un puerto especificado por el programdor en código esperando cualquier mensaje mandado por un cliente. 
 
@@ -25,7 +25,7 @@ Los mensajes son mandados en forma de string con formato Json. No solamente reci
 
 **instertar imagen del servidor**
 
-#Pathfindin A*
+# Pathfindin A*
 
 Es un algoritmo desarrollado para la detección mas corta desde el balón hasta la portería de la computadora. Para detectar este camino recibe una matriz cargada con los obstáculos y va decidiendo el camino dependiendo de peso que conlleva hacer cada acción. 
 
