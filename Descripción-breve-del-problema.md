@@ -1,9 +1,9 @@
-# ¿De qué trata?
+# BP game
 
 **inserar descripcion ** 
 
 
-# ¿Cómo funciona el gameplay?
+# Genetic Puzzle
 
 **inserar descripcion **
 
