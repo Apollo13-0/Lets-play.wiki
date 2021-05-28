@@ -19,4 +19,7 @@ A continuación se explica como se utilizan dichas estructuras, para el desarrol
 
 ## ¿Dónde y por qué? se utilizan
 Es una matriz estática 5 filas por 10 columnas utilizada para representar el campo de fútbol del BP Game. Se decidió utilizar esta matriz para poder controlar y tener acceso a las posiciones de los obstáculos y de la bola. La posición inicial del recorrido y los obstáculos son requisitos para los algoritmos de Backtracking y Pathfinding A*, por lo que se utiliza esta misma matriz para recorrerla dependiendo del algoritmo y decidiendo un camino en la matriz para llegar a la meta. Pero antes de poder realizar se debe de crear los obstáculos de forma aleatoria en la matriz, de la siguiente manera:
+![](https://github.com/Apollo13-0/Lets-play/blob/master/Wiki/Matrix%20Evidence.png)
+
+Además por medio de esta misma captura se evidencia el uso de la matriz en nuestro código. 
 
