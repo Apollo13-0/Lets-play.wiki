@@ -30,9 +30,13 @@ Los mensajes son mandados en forma de string con formato Json. No solamente reci
 Es un algoritmo desarrollado para la detección más corta desde el balón hasta la portería de la computadora. Para detectar este camino recibe una matriz cargada con los obstáculos y va decidiendo el camino dependiendo de peso que conlleva hacer cada acción. 
 
 ## Funcionamiento de la clase
-Para hacer un movimiento en diagonal en la matriz cuesta 1.4 y un movimiento en horizontal o vertical solamente 1, se decidieron estos valores en base a que la bola necesita más potencia para viajar en diagonal que en horizontal o vertical. El algoritmo va eligiendo padres dependiendo de su heurística para revisar los nodos adyacentes y calcular sus heurísticas para elegir al próximo padre. Estos padres se van guardando en una lista (Closed List) al igual que los nodos a los que ya se les calculo la heurística se guardan en otro (Open List). El algoritmo finalmente retorna el camino que encontró en forma de una lista con las posiciones de los nodos en la matriz.
+Para hacer un movimiento en diagonal en la matriz cuesta 1.4 y un movimiento en horizontal o vertical solamente 1, se decidieron estos valores en base a que la bola necesita más potencia para viajar en diagonal que en horizontal o vertical. El algoritmo va eligiendo padres dependiendo de su heurística para revisar los nodos adyacentes y calcular sus heurísticas para elegir al próximo padre. Estos padres se van guardando en una lista (Closed List) al igual que los nodos a los que ya se les calculo la heurística se guardan en otro (Open List).
 
 **Insertar imagen del Pathfinding**
+
+ El algoritmo finalmente retorna el camino que encontró en forma de una lista con las posiciones de los nodos en la matriz. Lista creada en el siguiente método
+
+
 
 # Algoritmo Genético 
 
