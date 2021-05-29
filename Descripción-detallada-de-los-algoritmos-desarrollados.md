@@ -23,7 +23,8 @@ Esta función inicia un socket server que se encarga de escuchar en un puerto es
 ## Funcionamiento de la clase
 Los mensajes son mandados en forma de string con formato Json. No solamente recibe el mensaje, si no que también lo descodifica y comprende y envía una respuesta al cliente dependiendo de las acciones que se debieron tomar.
 
-**instertar imagen del servidor**
+![](https://github.com/Apollo13-0/Lets-play/blob/master/Wiki/Server1.png)
+![](https://github.com/Apollo13-0/Lets-play/blob/master/Wiki/Server2.png)
 
 # Pathfinding A*
 
@@ -32,10 +33,14 @@ Es un algoritmo desarrollado para la detección más corta desde el balón hasta
 ## Funcionamiento de la clase
 Para hacer un movimiento en diagonal en la matriz cuesta 1.4 y un movimiento en horizontal o vertical solamente 1, se decidieron estos valores en base a que la bola necesita más potencia para viajar en diagonal que en horizontal o vertical. El algoritmo va eligiendo padres dependiendo de su heurística para revisar los nodos adyacentes y calcular sus heurísticas para elegir al próximo padre. Estos padres se van guardando en una lista (Closed List) al igual que los nodos a los que ya se les calculo la heurística se guardan en otro (Open List).
 
-**Insertar imagen del Pathfinding**
+![](https://github.com/Apollo13-0/Lets-play/blob/master/Wiki/AStar1.png)
+
+![](https://github.com/Apollo13-0/Lets-play/blob/master/Wiki/AStar2.png)
+
+![](https://github.com/Apollo13-0/Lets-play/blob/master/Wiki/AStar3.png)
 
  El algoritmo finalmente retorna el camino que encontró en forma de una lista con las posiciones de los nodos en la matriz. Lista creada en el siguiente método
-
+![](https://github.com/Apollo13-0/Lets-play/blob/master/Wiki/MakePath.png)
 
 
 # Algoritmo Genético 
