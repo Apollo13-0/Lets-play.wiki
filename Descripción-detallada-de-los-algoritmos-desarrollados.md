@@ -48,23 +48,31 @@ Para hacer un movimiento en diagonal en la matriz cuesta 1.4 y un movimiento en 
 Un algoritmo genético trata de replicar el modelo de selección natural que propuso Darwin. Este modelo básicamente dice que, dentro de una población, los individuos que sobreviven son aquellos que están más adaptados al medio. El algoritmo genético se utiliza para resolver problemas de búsqueda y optimización pues se basan en hacer evolucionar poblaciones de soluciones hacia valores óptimos del problema. 
 
 ## Funcionamiento de la clase 
-Se interpreta como una matriz de números el rompecabezas a armar con la clase GAPad, el algoritmo tiene la capacidad de desordenar el rompecabezas por su cuenta con un propio método llamado 'suffle()'. 
+Se interpreta como una matriz de números el rompecabezas a armar con la clase `GAPad`, el algoritmo tiene la capacidad de desordenar el rompecabezas por su cuenta con un propio método llamado `suffle()`. 
 
 **Foto de Pad y shuffle**
+![](https://github.com/Apollo13-0/Lets-play/blob/master/Wiki/GAPad.png)
 
-Con el rompecabezas ya creado y barajado se emplea un Genetic Solver encargado de inicializar la población original
+![](https://github.com/Apollo13-0/Lets-play/blob/master/Wiki/shuffle().png)
+
+Con el rompecabezas ya creado y barajado se emplea un `Genetic Solver` encargado de inicializar la población original
 
 **Foto de Solver**
+
+![](https://github.com/Apollo13-0/Lets-play/blob/master/Wiki/solver.png)
 
 Luego se hace un cruce de los individuos para mezclar los genes que posee cada uno y así dar paso a una nueva generación.
 
 **Foto cross over**
+![](https://github.com/Apollo13-0/Lets-play/blob/master/Wiki/cross_over.png)
 
 Esta nueva generación se emplea en el calculo del error tanto el asociado a la matriz como al asociado al largo del gen del cromosoma
 
 **Foto calculate error**
+![](https://github.com/Apollo13-0/Lets-play/blob/master/Wiki/calculate_error.png)
 
 Seguidamente, se determina el mejor individuo en base a el error calculado con anterioridad. El propio algoritmo encuentra una solución al rompecabezas cuando el error asociado a la matriz es 0, a pesar de que no siempre encuentra la respuesta correcta, determina una respuesta óptima al finalizar las iteraciones máximas con el individuo que posea menor error.
 
 **Foto calculate error**
+![](https://github.com/Apollo13-0/Lets-play/blob/master/Wiki/select_best.png)
    
