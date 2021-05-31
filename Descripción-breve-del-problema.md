@@ -17,6 +17,8 @@ Otra parte esencial del proyecto es la creación de un programa que reciba una i
 El lenguaje que se utiliza para desarrollar el proyecto es C++ y C#, además se utiliza Unity para el desarrollo de la interfaz, además de importar las bibliotecas externas:
 
 * nlohmann/json
+* tinyxml
+* opencv
 
 
 
